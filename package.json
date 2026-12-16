@@ -1,0 +1,52 @@
+{
+  "name": "medusa-plugin-sequenzy",
+  "version": "1.0.0",
+  "description": "Official Sequenzy transactional email Notification Module Provider for Medusa v2",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/providers/sequenzy/index.js",
+  "types": "./dist/providers/sequenzy/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/providers/sequenzy/index.d.ts",
+      "import": "./dist/providers/sequenzy/index.js"
+    },
+    "./providers/sequenzy": {
+      "types": "./dist/providers/sequenzy/index.d.ts",
+      "import": "./dist/providers/sequenzy/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "medusa",
+    "medusa-v2",
+    "medusa-plugin",
+    "medusa-plugin-integration",
+    "medusa-notification",
+    "sequenzy",
+    "email",
+    "ecommerce"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sequenzy/medusa-plugin-sequenzy.git"
+  },
+  "homepage": "https://docs.sequenzy.com",
+  "peerDependencies": {
+    "@medusajs/framework": "^2.0.0",
+    "@medusajs/medusa": "^2.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.0"
+  },
+  "scripts": {
+    "prepare": "npm run build",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "bun test"
+  }
+}
